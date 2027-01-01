@@ -1,6 +1,6 @@
-# Trash to Treasure: player guide
+# Junkyard Diggers: player guide
 
-The public website of the Roblox game Trash to Treasure: items, stations and carts, Prestige levels and rewards, in Ukrainian and English. Planned things are marked as planned.
+The public website of the Roblox game Junkyard Diggers: items, stations and carts, Prestige levels and rewards, in Ukrainian and English. Planned things are marked as planned.
 
 It is a static site without a build step. Open `index.html` in a browser to see it.
 

@@ -246,7 +246,7 @@ const rewardsPage = () => `<header class="wrap"><h1>${t('Нагороди', 'Rew
 const HEAP = [['backyard_rocket', 42, -4, 38, 12], ['wobbly_fridge', 14, 9, 35, -9], ['polpo_lampadario', 64, 12, 32, 5], ['leaky_bathtub', 60, 32, 34, 4], ['squeaky_bicycle', 2, 32, 33, -6], ['sleepy_sofa', 29, 31, 37, -3], ['gattone_termosifone', 49, 47, 30, 3], ['humming_toaster', 30, 51, 17, -8], ['serpentino_calzino', 82, 47, 17, 6], ['tin_can_crown', 41, 23, 15, -10], ['grumpy_gnome', 20, 49, 18, 4], ['riccio_forchettino', 76, 57, 16, 0], ['lonely_boot', 7, 57, 15, 8], ['robot_shell', 42, 59, 15, -4]];
 const door = (h, pics, name, text) => `<a href="#${h}"><div>${pics.map(p => img(p, '', 140)).join('')}</div><span><b>${name}</b>${text}</span></a>`;
 const homePage = () => `<header class="hero"><svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--hill2)" d="M0 120C200 40 380 30 560 90S960 10 1200 80V400H0Z"/><path fill="var(--hill)" d="M0 190C180 120 420 170 620 130S1000 110 1200 160V400H0Z"/><path fill="var(--yard)" d="M0 330C240 290 420 190 720 185S1100 230 1200 250V400H0Z"/><path fill="var(--yard2)" d="M0 385C300 350 520 300 800 300S1120 325 1200 335V400H0Z"/></svg>
-<div><div><h1>Trash to Treasure</h1><p>${t('Викопуй мотлох на спільному звалищі, лагодь, продавай і збирай власний музей. Тут є все про предмети, станції, Prestige та нагороди гри в Roblox.', 'Dig up junk in a shared yard, repair it, sell it and fill a museum of your own. This is the guide to the items, stations, Prestige levels and rewards of the Roblox game.')}</p></div>
+<div><div><h1>Junkyard Diggers</h1><p>${t('Викопуй мотлох на спільному звалищі, лагодь, продавай і збирай власний музей. Тут є все про предмети, станції, Prestige та нагороди гри в Roblox.', 'Dig up junk in a shared yard, repair it, sell it and fill a museum of your own. This is the guide to the items, stations, Prestige levels and rewards of the Roblox game.')}</p></div>
 <div class="heap">${HEAP.map(([i, x, y, w, r]) => `<a href="#${i}" style="left:${x}%;top:${y}%;width:${w}%;rotate:${r}deg">${img(i, ITEMS.find(d => d.id == i).name, 480)}</a>`).join('')}</div></div></header>
 <main class="wrap"><div class="doors">
 ${door('items', ['pocket_volcano', 'slice_of_moon'], t('Предмети', 'Items'), t(`${ITEMS.length} знахідок: ціни, шанси, ефекти в музеї.`, `${ITEMS.length} finds: value, chances, museum effects.`))}
@@ -271,10 +271,10 @@ const fill = () => { if (page == 'items') itemList(); if (page == 'stations') st
 const draw = () => {
   document.documentElement.lang = uk ? 'uk' : 'en'; D = stations();
   const n = NAMES();
-  $('top').innerHTML = `<div><a class="name" href="#home">Trash to Treasure</a><span class="links">${Object.keys(n).map(k => `<a href="#${k}"${k == page ? ' aria-current="page"' : ''}>${n[k]}</a>`).join('')}</span><button id="lang" lang="${uk ? 'en' : 'uk'}">${uk ? 'English' : 'Українська'}</button></div>`;
+  $('top').innerHTML = `<div><a class="name" href="#home">Junkyard Diggers</a><span class="links">${Object.keys(n).map(k => `<a href="#${k}"${k == page ? ' aria-current="page"' : ''}>${n[k]}</a>`).join('')}</span><button id="lang" lang="${uk ? 'en' : 'uk'}">${uk ? 'English' : 'Українська'}</button></div>`;
   $('app').innerHTML = PAGES[page]();
   $('end').innerHTML = `<p>${t(`Числа взяті з гри станом на ${date()} і ще можуть змінитися. Гра в розробці, сайт оновлюється разом із нею.`, `Numbers are from the game as of ${date()} and may still change. The game is in development, and this site grows with it.`)}</p>`;
-  document.title = page == 'home' ? 'Trash to Treasure' : n[page] + ' · Trash to Treasure'; fill();
+  document.title = page == 'home' ? 'Junkyard Diggers' : n[page] + ' · Junkyard Diggers'; fill();
 };
 const clear = () => { Object.assign(F, { q: '', rar: '', kind: '', use: '', sq: '', show: '' }); draw() };
 // #items is a page, #lonely_boot a card on it, so that every card has a link of its own.
