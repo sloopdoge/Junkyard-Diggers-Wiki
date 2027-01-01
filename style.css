@@ -58,7 +58,7 @@ dt{font-size:15px;color:var(--soft);line-height:1.2}dd{margin:0;font-weight:700;
 
 /* planned, not in the game yet */
 .plan{border-style:dashed!important}.plan .tag{background:var(--plan)}
-.soon{grid-column:1/-1;border:3px dashed var(--edge);border-radius:6px;padding:9px 12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.soon div{display:flex;gap:6px}.soon img{width:76px}.soon p{flex:1 1 200px}.soon .tag{display:table;background:var(--plan);margin-bottom:4px}
+.soon{grid-column:1/-1;border:3px dashed var(--edge);border-radius:6px;padding:9px 12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.soon div{display:flex;gap:6px}.soon img{width:76px}.soon p{flex:1 1 200px}.soon .tag{display:table;background:var(--plan);margin-bottom:4px}.soon.now{border-style:solid}.soon.now .tag{background:var(--go)}
 .way{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0 14px}.way h3{font-size:21px}.way .box div{display:flex;align-items:center;gap:6px;margin:6px 0}.way img{width:84px;flex:0 1 84px}.way i{font-style:normal;font-weight:800;font-size:24px}
 .bars{display:grid;gap:6px;margin-top:12px}.bars div{display:grid;grid-template-columns:52px 210px minmax(0,1fr) 150px;gap:10px;align-items:center}.bars u{text-decoration:none}.bars i{display:block;height:24px;border-radius:4px;background:var(--go)}.bars .later i{background:var(--plan)}.bars b{font-size:22px;font-weight:800}.bars span{line-height:1.15}
 .parts{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:10px;text-align:center;line-height:1.15}.parts a{text-decoration:none}.parts img{width:96px;margin:0 auto 4px}
@@ -86,3 +86,4 @@ article{grid-template-columns:112px minmax(0,1fr);padding:12px;gap:12px}article 
 .row{gap:10px}.row>*{padding:9px}.gift{height:96px}.gift.many{grid-template-columns:repeat(2,minmax(0,1fr));align-content:center}.gift.many img{height:40px;object-fit:contain;margin:auto}.gets{font-size:19px}.find h3{font-size:18px;overflow-wrap:anywhere}
 .bar{padding:6px 12px;gap:4px 12px}.bar label{flex:1 1 40%;font-size:15px}.bar.three{flex-wrap:nowrap;gap:16px}.bar.three label{flex:1 1 0}.bar button{flex:1 1 40%}}
 #top .links{display:flex}
+[hidden]{display:none!important}
