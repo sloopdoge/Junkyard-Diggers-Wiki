@@ -238,6 +238,7 @@ const rewardsPage = () => `<header class="wrap"><h1>${t('Нагороди', 'Rew
   [t('Пропустив день', 'Missed a day'), t('Щоденний ряд починається знову з першого дня.', 'The daily row starts again at day 1.')],
   [t('Новий день', 'A new day'), t(`Для всіх починається о 00:00 UTC. У тебе це ${midnight()}.`, `It begins at 00:00 UTC for everybody. That is ${midnight()} on your clock.`)],
   [t('Склад повний', 'Storage full'), t("Річ не пропадає. Вона чекає у вікні Rewards, доки з'явиться місце.", 'The find is not lost. It waits in the window Rewards until there is room.')],
+  [t('Промокоди', 'Promo codes'), t('Введи код у магазині гри, на вкладці Codes. Він одразу дає подарунок: монети, Scrap, річ або час із подвійним продажем. Кожен код діє для тебе один раз, великі й малі літери однакові.', 'Type a code in the store of the game, on the page Codes. It brings a present at once: coins, Scrap, a find or time with double sales. Each code works once for you, and small and capital letters are the same.')],
   [t('Prestige і рейтинги', 'Prestige and leaderboards'), t('Prestige не скидає забрані нагороди й не дає їх удруге. Монети з нагород не рахуються в рейтингах.', 'Prestige neither resets the rewards you took nor gives them again. Coins from rewards do not count on the leaderboards.')],
 ].map(([a, b]) => `<div><h3>${a}</h3><p>${b}</p></div>`).join('')}</div></section>`;
 
