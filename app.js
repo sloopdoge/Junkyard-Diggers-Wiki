@@ -259,7 +259,8 @@ ${door('rewards', ['tin_can_crown', 'bottled_storm'], t('Нагороди', 'Rew
   ['shop', t('Продавай', 'Sell'), t('Став ціну сам, виконуй замовлення діда або виставляй лоти на аукціон.', 'Set your own price, fill the orders of the old man, or offer lots at the auction.')],
   ['upgrade_board', t('Покращуй', 'Upgrade'), t('За монети й Scrap: лопата, рюкзак, віз, удача та інше.', 'For coins and Scrap: shovel, backpack, cart, luck and more.')],
   ['museum', t('Збирай музей', 'Fill the museum'), t('Rare та Epic дають там ефекти, і Prestige їх не забирає.', 'Rare and Epic items give effects there, and Prestige never takes them.')],
-].map(([i, a, b]) => `<li>${img(i, '', 104)}<div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol></main>`;
+].map(([i, a, b]) => `<li>${img(i, '', 104)}<div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol>
+<div class="group"><h2>${t('Звук', 'Sound')}</h2><p>${t('Кнопка Sound відкриває чотири окремі гучності: музика, світ (роботи, вози, лопата), сповіщення і станції. Кожну можна вимкнути, і гра пам\'ятає вибір.', 'The Sound button opens four separate volumes: music, the world (robots, carts, the shovel), notices and stations. Each can be turned off, and the game remembers your choice.')}</p></div></main>`;
 
 /* ---------- frame ---------- */
 const PAGES = { home: homePage, items: itemsPage, stations: stationsPage, prestige: prestigePage, rewards: rewardsPage };
