@@ -36,16 +36,16 @@ const ITEMS = [
 const STATIONS = {"cart":[3,6,9,12,18,24,30,36,42,51,60],"speed":[100,150,200,250,300,350,400,450,500,550,600],"storage":[12,24,45,75,120,170,235,310,400,500,600],"shop":[4,5,6,7,8,9,10,11,12,13,14],"limits":[1,1,2,4,6,7,8,9,10,11],"clean":[8,50],"repair":[10,30],"recycle":[2,6],"unload":[2,5],"station":[120,8],"steps":[[3000,150],[6000,300],[9000,450],[12000,600],[15000,750]]};
 const EXHIBITS = 8;
 const LEVELS = [
-{"n":0,"price":0,"museum":3,"useful":2,"museumCost":[550,55],"shop":5,"shopAll":[12,1],"fx":{"SalePrice":0,"Luck":0,"WalkSpeed":0,"Digging":0},"limit":1,"follow":1},
-{"n":1,"price":60,"museum":5,"useful":2,"museumCost":[1400,110],"shop":6,"shopAll":[32,2],"fx":{"SalePrice":2,"Luck":2,"WalkSpeed":0,"Digging":0},"limit":1,"follow":1},
-{"n":2,"price":460,"museum":7,"useful":2,"museumCost":[2200,150],"shop":7,"shopAll":[72,3],"fx":{"SalePrice":4,"Luck":4,"WalkSpeed":0,"Digging":0},"limit":2,"follow":1},
-{"n":3,"price":2400,"museum":9,"useful":1,"museumCost":[3000,190],"shop":8,"shopAll":[137,4],"fx":{"SalePrice":6,"Luck":6,"WalkSpeed":0,"Digging":0},"limit":4,"follow":1},
-{"n":4,"price":4300,"museum":11,"useful":0,"museumCost":[3800,230],"shop":9,"shopAll":[252,6],"fx":{"SalePrice":8,"Luck":8,"WalkSpeed":0,"Digging":0},"limit":6,"follow":1},
-{"n":5,"price":7700,"museum":13,"useful":0,"museumCost":[4600,270],"shop":10,"shopAll":[462,10],"fx":{"SalePrice":10,"Luck":10,"WalkSpeed":5,"Digging":3},"limit":7,"follow":3},
-{"n":6,"price":12300,"museum":15,"useful":0,"museumCost":[5400,310],"shop":11,"shopAll":[822,17],"fx":{"SalePrice":12,"Luck":12,"WalkSpeed":10,"Digging":6},"limit":8,"follow":3},
-{"n":7,"price":18700,"museum":17,"useful":0,"museumCost":[6200,350],"shop":12,"shopAll":[1452,29],"fx":{"SalePrice":14,"Luck":14,"WalkSpeed":15,"Digging":9},"limit":9,"follow":3},
-{"n":8,"price":27000,"museum":19,"useful":0,"museumCost":[7000,390],"shop":13,"shopAll":[2552,50],"fx":{"SalePrice":16,"Luck":16,"WalkSpeed":20,"Digging":12},"limit":10,"follow":3},
-{"n":9,"price":38200,"museum":21,"useful":0,"museumCost":[7800,430],"shop":14,"shopAll":[4452,87],"fx":{"SalePrice":18,"Luck":18,"WalkSpeed":25,"Digging":15},"limit":11,"follow":5}
+{"n":0,"price":0,"scrap":0,"museum":3,"useful":2,"museumCost":[550,55],"shop":5,"shopAll":[12,1],"fx":{"SalePrice":0,"Luck":0,"WalkSpeed":0,"Digging":0},"limit":1,"follow":1},
+{"n":1,"price":60,"scrap":10,"museum":5,"useful":2,"museumCost":[1400,110],"shop":6,"shopAll":[32,2],"fx":{"SalePrice":2,"Luck":2,"WalkSpeed":0,"Digging":0},"limit":1,"follow":1},
+{"n":2,"price":460,"scrap":25,"museum":7,"useful":2,"museumCost":[2200,150],"shop":7,"shopAll":[72,3],"fx":{"SalePrice":4,"Luck":4,"WalkSpeed":0,"Digging":0},"limit":2,"follow":1},
+{"n":3,"price":2400,"scrap":60,"museum":9,"useful":1,"museumCost":[3000,190],"shop":8,"shopAll":[137,4],"fx":{"SalePrice":6,"Luck":6,"WalkSpeed":0,"Digging":0},"limit":4,"follow":1},
+{"n":4,"price":4300,"scrap":130,"museum":11,"useful":0,"museumCost":[3800,230],"shop":9,"shopAll":[252,6],"fx":{"SalePrice":8,"Luck":8,"WalkSpeed":0,"Digging":0},"limit":6,"follow":1},
+{"n":5,"price":7700,"scrap":200,"museum":13,"useful":0,"museumCost":[4600,270],"shop":10,"shopAll":[462,10],"fx":{"SalePrice":10,"Luck":10,"WalkSpeed":5,"Digging":3},"limit":7,"follow":3},
+{"n":6,"price":12300,"scrap":270,"museum":15,"useful":0,"museumCost":[5400,310],"shop":11,"shopAll":[822,17],"fx":{"SalePrice":12,"Luck":12,"WalkSpeed":10,"Digging":6},"limit":8,"follow":3},
+{"n":7,"price":18700,"scrap":350,"museum":17,"useful":0,"museumCost":[6200,350],"shop":12,"shopAll":[1452,29],"fx":{"SalePrice":14,"Luck":14,"WalkSpeed":15,"Digging":9},"limit":9,"follow":3},
+{"n":8,"price":27000,"scrap":430,"museum":19,"useful":0,"museumCost":[7000,390],"shop":13,"shopAll":[2552,50],"fx":{"SalePrice":16,"Luck":16,"WalkSpeed":20,"Digging":12},"limit":10,"follow":3},
+{"n":9,"price":38200,"scrap":500,"museum":21,"useful":0,"museumCost":[7800,430],"shop":14,"shopAll":[4452,87],"fx":{"SalePrice":18,"Luck":18,"WalkSpeed":25,"Digging":15},"limit":11,"follow":5}
 ];
 const REWARDS = {"time":[{"Minutes":5,"Reward":{"Coins":15}},{"Minutes":15,"Reward":{"Scrap":5}},{"Minutes":30,"Reward":{"Coins":30,"Scrap":10}},{"Minutes":60,"Reward":{"Find":"Rare"}}],"daily":[{"Coins":30,"Scrap":10},{"Coins":50,"Scrap":15},{"Coins":100},{"Coins":120,"Scrap":30},{"Find":"Rare"},{"Find":"Epic"},{"BoostSeconds":600,"Coins":200,"Scrap":50}],"idle":3};
 // Recipes: price in coins and Scrap, parts with their number, and what is made before. robotic: [times the wooden cart, studs per second].
